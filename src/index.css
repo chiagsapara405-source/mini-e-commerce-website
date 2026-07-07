@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'panchang';
+    src: url('./assets/fonts/Panchang-Medium.ttf') format('truetype');
+}
+
+body {
+  background-color: #f5f5f5; /* Off-white, subtle modern minimal */
+}
+
+.hero-background {
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .hero-background {
+    background-position: center 25%;
+  }
+}
+
+a:hover {
+  border-bottom: 1px solid black;
+}
